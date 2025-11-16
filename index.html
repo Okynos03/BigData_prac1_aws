@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AWS Sales Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>AWS Sales Dashboard</h1>
+
+    <div class="grid">
+
+        <!-- TOTAL SALES BY CATEGORY -->
+        <div class="card">
+            <h2>Total Sales by Category</h2>
+            <canvas id="chartSales"></canvas>
+        </div>
+
+        <!-- AVG PROFIT MARGIN -->
+        <div class="card">
+            <h2>Average Profit Margin by Category</h2>
+            <canvas id="chartProfit"></canvas>
+        </div>
+
+        <!-- TOTAL QUANTITY BY REGION -->
+        <div class="card">
+            <h2>Total Quantity by Region</h2>
+            <canvas id="chartQuantity"></canvas>
+        </div>
+
+        <!-- TOP PRODUCTS BY REGION -->
+        <div class="card">
+            <h2>Top Products by Region</h2>
+
+            <select id="regionSelect">
+                <option value="">Select region</option>
+                <option value="NORTH">NORTH</option>
+                <option value="SOUTH">SOUTH</option>
+                <option value="EAST">EAST</option>
+                <option value="WEST">WEST</option>
+                <option value="CENTRAL">CENTRAL</option>
+            </select>
+
+            <canvas id="chartTopProducts"></canvas>
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
